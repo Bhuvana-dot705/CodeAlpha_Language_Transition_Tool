@@ -1,7 +1,5 @@
 # CodeAlpha_Language_Transition_Tool
-# CodeAlpha AI Internship Projects
 
-A collection of selected projects built for the CodeAlpha AI Internship. The projects explore language translation, FAQ question matching, and video object detection and tracking using Python and Streamlit.
 
 ## About Me
 
